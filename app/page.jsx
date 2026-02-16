@@ -30,9 +30,14 @@ export default function Page() {
                 <ContextAlert className="mb-6" />
                 <h1 className="mb-4">Netlify Platform Starter - Next.js</h1>
                 <p className="mb-6 text-lg">Get started with Next.js and Netlify in seconds.</p>
-                <Link href="https://docs.netlify.com/frameworks/next-js/overview/" className="btn btn-lg sm:min-w-64">
-                    Read the Docs
-                </Link>
+                <div className="flex flex-wrap gap-3">
+                    <Link href="https://docs.netlify.com/frameworks/next-js/overview/" className="btn btn-lg sm:min-w-64">
+                        Read the Docs
+                    </Link>
+                    <Link href="/particles" className="btn btn-lg sm:min-w-64">
+                        View 3D Particles Demo
+                    </Link>
+                </div>
             </section>
             {!!ctx && (
                 <section className="flex flex-col gap-4">
